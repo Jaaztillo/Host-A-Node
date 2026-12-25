@@ -3,7 +3,7 @@
 ValleyFlow is an open-source flood-monitoring hardware movement built to prove we aren't limited by our resources or education. By gathering street-level water data and keeping the PCB, CAD, and firmware open, it aims to inspire the next generation—including my sibling aspiring to enter civil engineering—to tackle local flooding and drought.
 
 - **Live Map & Website:** https://valleyflow-rgv.vercel.app
-- **GoFundMe Campaign:** [Add GoFundMe URL]
+- **GoFundMe Campaign:** https://gofund.me/5453b62e2
 
 ## Why This Matters
 Heavy rain turns the Rio Grande Valley's flat streets into dangerous flash floods in minutes, trapping cars before drivers even know which roads are underwater.
